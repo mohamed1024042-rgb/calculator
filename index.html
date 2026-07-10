@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="midnight">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-container">
+        <div class="theme-bar">
+            <button class="theme-dot midnight" onclick="setTheme('midnight')"></button>
+            <button class="theme-dot cyberpunk" onclick="setTheme('cyberpunk')"></button>
+            <button class="theme-dot retro" onclick="setTheme('retro')"></button>
+        </div>
+
+        <div class="calculator">
+            <div class="history-log" id="history"></div>
+            <input type="text" class="screen" id="screen" readonly />
+            
+            <div class="keys">
+                <button class="btn btn-clear" onclick="clearScreen()">AC</button>
+                <button class="btn btn-op" onclick="pressOp('/')">&divide;</button>
+                <button class="btn btn-op" onclick="pressOp('*')">&times;</button>
+                <button class="btn btn-op" onclick="pressOp('-')">-</button>
+
+                <button class="btn" onclick="pressNum('7')">7</button>
+                <button class="btn" onclick="pressNum('8')">8</button>
+                <button class="btn" onclick="pressNum('9')">9</button>
+                <button class="btn btn-op" onclick="pressOp('+')">+</button>
+
+                <button class="btn" onclick="pressNum('4')">4</button>
+                <button class="btn" onclick="pressNum('5')">5</button>
+                <button class="btn" onclick="pressNum('6')">6</button>
+                <button class="btn btn-equals" onclick="calculate()">=</button>
+
+                <button class="btn" onclick="pressNum('1')">1</button>
+                <button class="btn" onclick="pressNum('2')">2</button>
+                <button class="btn" onclick="pressNum('3')">3</button>
+                <button class="btn" onclick="pressNum('0')">0</button>
+                
+                <button class="btn" onclick="pressDot('.')">.</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
